@@ -10,4 +10,4 @@ Features include:
 
 ## Run
 ```bash
-python goal_planner_main.py
+python goal.py
